@@ -1,5 +1,7 @@
 ---
 date: 2026-09-09
+category:
+  - "Blog"
 title: جواب به بدبینی‌ها درباره‌ی هوش مصنوعی
 tags:
   - persian
