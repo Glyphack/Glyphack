@@ -1,0 +1,611 @@
+[
+  {
+    "title": "Beware The Man Of One Study",
+    "url": "https://slatestarcodex.com/2014/12/12/beware-the-man-of-one-study/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "The Parable Of The Talents",
+    "url": "https://slatestarcodex.com/2015/01/31/the-parable-of-the-talents/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "6 things I wish I knew the day I started Berklee",
+    "url": "https://sive.rs/berklee",
+    "authors": [
+      "Derek Sivers"
+    ]
+  },
+  {
+    "title": "On bad advice",
+    "url": "https://scattered-thoughts.net/writing/on-bad-advice/#context-matters",
+    "authors": [
+      "scattered-thoughts.net"
+    ]
+  },
+  {
+    "title": "Book Review: Zero To One",
+    "url": "https://slatestarcodex.com/2019/01/31/book-review-zero-to-one/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "Your Life As Pornography",
+    "url": "https://ranprieur.com/essays/youporn.html",
+    "authors": [
+      "ranprieur.com"
+    ]
+  },
+  {
+    "title": "The Goddess of Everything Else",
+    "url": "https://www.youtube.com/watch?v=Bbwp4PbWYzw",
+    "authors": [
+      "Rational Animations"
+    ]
+  },
+  {
+    "title": "The Egg - A Short Story",
+    "url": "https://www.youtube.com/watch?v=h6fcK_fRYaI",
+    "authors": [
+      "Kurzgesagt – In a Nutshell"
+    ]
+  },
+  {
+    "title": "Game Theory As A Dark Art",
+    "url": "https://www.greaterwrong.com/posts/A2Qam9Bd9xpbb2wLQ/game-theory-as-a-dark-art",
+    "authors": [
+      "greaterwrong.com"
+    ]
+  },
+  {
+    "title": "J. K. Rowling Harvard Speech on The Fringe Benefits of Failure, and the Importance of Imagination",
+    "url": "https://www.youtube.com/watch?v=VYPGkcwa6Tw",
+    "authors": [
+      "The Good Life Mentor"
+    ]
+  },
+  {
+    "title": "What to learn",
+    "url": "https://danluu.com/learn-what/",
+    "authors": [
+      "danluu.com"
+    ]
+  },
+  {
+    "title": "Can It Be Wrong To Crystallize Patterns?",
+    "url": "https://slatestarcodex.com/2014/03/15/can-it-be-wrong-to-crystallize-patterns/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "Nonfiction Writing Advice",
+    "url": "https://slatestarcodex.com/2016/02/20/writing-advice/",
+    "authors": [
+      "Posted On"
+    ]
+  },
+  {
+    "title": "Isaac Asimov Asks, “How Do People Get New Ideas?”",
+    "url": "https://www.technologyreview.com/2014/10/20/169899/isaac-asimov-asks-how-do-people-get-new-ideas/",
+    "authors": [
+      "Isaac Asimov"
+    ]
+  },
+  {
+    "title": "Don't Take the Black Pill (Text Adaptation)",
+    "url": "https://andrewkelley.me/post/dont-take-black-pill.html",
+    "authors": [
+      "Andrew Kelley"
+    ]
+  },
+  {
+    "title": "The Lottery of Fascinations",
+    "url": "https://slatestarcodex.com/2013/06/30/the-lottery-of-fascinations/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "Strong Inference Certain Systematic Methods Of Scientific Thinking May Produce Much More Rapid Progress Than Others",
+    "url": "https://readwise.io/reader/document_raw_content/436235261",
+    "authors": [
+      "John R. Platt"
+    ]
+  },
+  {
+    "title": "The Best Programming Game",
+    "url": "https://thume.ca/2013/04/10/the-best-programming-videogame/",
+    "authors": [
+      "Tristan Hume"
+    ]
+  },
+  {
+    "title": "This Is Water David Foster Wallace Commencement Speech",
+    "url": "https://www.youtube.com/watch?v=DCbGM4mqEVw",
+    "authors": [
+      "Jeffrey Danese"
+    ]
+  },
+  {
+    "title": "how do I stop participating?",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/01/18/how-do-i-stop.html",
+    "authors": [
+      "the singularity is nearer"
+    ]
+  },
+  {
+    "title": "8 Excellent Technical Talks That'll Change How You Think",
+    "url": "https://monicalent.com/blog/2019/01/01/favorite-programming-talks/",
+    "authors": [
+      "Monica Lent"
+    ]
+  },
+  {
+    "title": "grug make design. grug not know much. but grug know pain. grug try to avoid pain. grug learn over many fire-cycles.",
+    "url": "https://www.grug.design/know",
+    "authors": [
+      "grug.design"
+    ]
+  },
+  {
+    "title": "Pay yourself first",
+    "url": "https://world.hey.com/dhh/pay-yourself-first-e86f8147",
+    "authors": [
+      "David Heinemeier Hansson (dhh@hey.com)"
+    ]
+  },
+  {
+    "title": "The Day You Became A Better Writer",
+    "url": "https://dilbertblog.typepad.com/the_dilbert_blog/2007/06/the_day_you_bec.html",
+    "authors": [
+      "Email Scott"
+    ]
+  },
+  {
+    "title": "Walking around the compiler",
+    "url": "https://bernsteinbear.com/blog/walking-around/",
+    "authors": [
+      "Max Bernstein's Blog"
+    ]
+  },
+  {
+    "title": "Implementing PEP 695",
+    "url": "https://jellezijlstra.github.io/pep695.html",
+    "authors": [
+      "Jelle Zijlstra"
+    ]
+  },
+  {
+    "title": "My RustConf 2018 Closing Keynote",
+    "url": "https://kyju.org/blog/rustconf-2018-keynote/",
+    "authors": [
+      "kyju.org"
+    ]
+  },
+  {
+    "title": "Resisting Temptation and Self-Serving Psychology",
+    "url": "https://www.youtube.com/watch?v=Psl6hQ8hGuc&list=PL41E3XFK25Fe8tLR7nqaDAJnlleFvGw5c&index=17&t=2s",
+    "authors": [
+      "Luke Smith"
+    ]
+  },
+  {
+    "title": "Chris McCandless - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chris_McCandless#Theories_of_starvation",
+    "authors": [
+      "wikipedia.org"
+    ]
+  },
+  {
+    "title": "The self-directives",
+    "url": "https://www.recurse.com/self-directives",
+    "authors": [
+      "Recurse Center"
+    ]
+  },
+  {
+    "title": "What I talk about when I talk about IRs",
+    "url": "https://bernsteinbear.com/blog/irs/",
+    "authors": [
+      "Max Bernstein's Blog"
+    ]
+  },
+  {
+    "title": "Hamming, \"Creativity\" (May 23, 1995)",
+    "url": "https://www.youtube.com/watch?v=FlTybZvds0U",
+    "authors": [
+      "securitylectures"
+    ]
+  },
+  {
+    "title": "Favorite compiler and interpreter resources",
+    "url": "https://eatonphil.com/compilers-and-interpreters.html",
+    "authors": [
+      "eatonphil.com"
+    ]
+  },
+  {
+    "title": "The Internet's Own Boy: The Story of Aaron Swartz",
+    "url": "https://www.youtube.com/watch?v=M85UvH0TRPc",
+    "authors": [
+      "DocumentaryStorm"
+    ]
+  },
+  {
+    "title": "High Agency In 30 Minutes",
+    "url": "https://www.highagency.com/",
+    "authors": [
+      "George Mack"
+    ]
+  },
+  {
+    "title": "Don't be a Career by Steve Jobs",
+    "url": "https://www.founderstribune.org/p/don-t-be-a-career-by-steve-jobs",
+    "authors": [
+      "The Founders' Tribune"
+    ]
+  },
+  {
+    "title": "So You Want To Make Marginal Progress...",
+    "url": "https://www.lesswrong.com/posts/Hgj84BSitfSQnfwW6/so-you-want-to-make-marginal-progress",
+    "authors": [
+      "johnswentworth"
+    ]
+  },
+  {
+    "title": "Making any integer with four 2s",
+    "url": "https://eli.thegreenplace.net/2025/making-any-integer-with-four-2s/",
+    "authors": [
+      "Eli Bendersky"
+    ]
+  },
+  {
+    "title": "In Praise of Idleness",
+    "url": "http://www.zpub.com/notes/idle.html",
+    "authors": [
+      "Bertrand Russell"
+    ]
+  },
+  {
+    "title": "We are destroying software",
+    "url": "http://antirez.com/news/145",
+    "authors": [
+      "<antirez>"
+    ]
+  },
+  {
+    "title": "Simplicity",
+    "url": "https://commandcenter.blogspot.com/2023/12/simplicity.html",
+    "authors": [
+      "commandcenter.blogspot.com"
+    ]
+  },
+  {
+    "title": "Delusional dreams of excess freedom",
+    "url": "https://world.hey.com/dhh/delusional-dreams-of-excess-freedom-e7507662",
+    "authors": [
+      "David Heinemeier Hansson (dhh@hey.com)"
+    ]
+  },
+  {
+    "title": "Errors are values",
+    "url": "https://go.dev/blog/errors-are-values",
+    "authors": [
+      "go.dev"
+    ]
+  },
+  {
+    "title": "postman",
+    "url": "http://web.cs.ucdavis.edu/~rogaway/classes/188/materials/postman.pdf",
+    "authors": [
+      "Phillip Rogaway"
+    ]
+  },
+  {
+    "title": "The complete FUN TO IMAGINE with Richard Feynman",
+    "url": "https://www.youtube.com/watch?v=P1ww1IXRfTA&t=0s",
+    "authors": [
+      "Christopher Sykes"
+    ]
+  },
+  {
+    "title": "HOWTO: Be more productive",
+    "url": "http://www.aaronsw.com/weblog/productivity",
+    "authors": [
+      "aaronsw.com"
+    ]
+  },
+  {
+    "title": "Andrew Kelley Practical Data Oriented Design (DoD)",
+    "url": "https://youtube.com/watch?v=IroPQ150F6c",
+    "authors": [
+      "ChimiChanga"
+    ]
+  },
+  {
+    "title": "The Toxoplasma Of Rage",
+    "url": "https://slatestarcodex.com/2014/12/17/the-toxoplasma-of-rage/",
+    "authors": [
+      "slatestarcodex.com"
+    ]
+  },
+  {
+    "title": "How not to be a noob - George Hotz",
+    "url": "https://www.youtube.com/watch?v=-v8pD0d5Bmk",
+    "authors": [
+      "Escaping the meta"
+    ]
+  },
+  {
+    "title": "Why We Can't Have Nice Software",
+    "url": "https://andrewkelley.me/post/why-we-cant-have-nice-software.html",
+    "authors": [
+      "Andrew Kelley"
+    ]
+  },
+  {
+    "title": "Learning By Writing",
+    "url": "https://www.lesswrong.com/posts/ii4xtogen7AyYmN6B/learning-by-writing",
+    "authors": [
+      "HoldenKarnofsky"
+    ]
+  },
+  {
+    "title": "Some reasons to work on productivity and velocity",
+    "url": "https://danluu.com/productivity-velocity/",
+    "authors": [
+      "danluu.com"
+    ]
+  },
+  {
+    "title": "David Heinemeier Hansson at Startup School 08",
+    "url": "https://www.youtube.com/watch?v=0CDXJ6bMkMY",
+    "authors": [
+      "startupschool"
+    ]
+  },
+  {
+    "title": "Crony Beliefs",
+    "url": "https://meltingasphalt.com/crony-beliefs/",
+    "authors": [
+      "meltingasphalt.com"
+    ]
+  },
+  {
+    "title": "How to Drop Out",
+    "url": "https://ranprieur.com/essays/dropout.html",
+    "authors": [
+      "ranprieur.com"
+    ]
+  },
+  {
+    "title": "Thinking in mental models",
+    "url": "https://www.julian.com/blog/mental-model-examples",
+    "authors": [
+      "Ad Astra"
+    ]
+  },
+  {
+    "title": "A blog post is a very long and complex search query to find fascinating people and make them route interesting stuff to your inbox",
+    "url": "https://www.henrikkarlsson.xyz/p/search-query",
+    "authors": [
+      "Henrik Karlsson"
+    ]
+  },
+  {
+    "title": "Nobody Is Perfect, Everything Is Commensurable",
+    "url": "https://slatestarcodex.com/2014/12/19/nobody-is-perfect-everything-is-commensurable/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "Enough problems to go around",
+    "url": "https://world.hey.com/dhh/enough-problems-to-go-around-c10b887d",
+    "authors": [
+      "David Heinemeier Hansson (dhh@hey.com)"
+    ]
+  },
+  {
+    "title": "The Goddess of Everything Else",
+    "url": "https://slatestarcodex.com/2015/08/17/the-goddess-of-everything-else-2/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "PROJECT IMPLICIT",
+    "url": "https://implicit.harvard.edu/implicit/",
+    "authors": [
+      "Harvard University Gazette"
+    ]
+  },
+  {
+    "title": "make believe",
+    "url": "https://sive.rs/mb",
+    "authors": [
+      "Derek Sivers"
+    ]
+  },
+  {
+    "title": "Kafka versus Nabokov",
+    "url": "https://matklad.github.io/2024/03/02/Kafka-vs-Nabokov.html",
+    "authors": [
+      "Alex Kladov"
+    ]
+  },
+  {
+    "title": "The compounding seeds of creativity",
+    "url": "https://world.hey.com/dhh/the-compounding-seeds-of-creativity-e7e212c0",
+    "authors": [
+      "David Heinemeier Hansson (dhh@hey.com)"
+    ]
+  },
+  {
+    "title": "A collection of (sometimes contradictory) beliefs I've developed on building...",
+    "url": "https://twitter.com/charliermarsh/status/1754216197359362150",
+    "authors": [
+      "Charlie Marsh"
+    ]
+  },
+  {
+    "title": "The Pinocchio Problem",
+    "url": "https://steve-yegge.blogspot.com/2007/01/pinocchio-problem.html",
+    "authors": [
+      "steve-yegge.blogspot.com"
+    ]
+  },
+  {
+    "title": "Book Review: Seeing Like A State",
+    "url": "https://slatestarcodex.com/2017/03/16/book-review-seeing-like-a-state/",
+    "authors": [
+      "Scott Alexander"
+    ]
+  },
+  {
+    "title": "A techno-pessimist manifesto",
+    "url": "https://graymirror.substack.com/p/a-techno-pessimist-manifesto",
+    "authors": [
+      "Curtis Yarvin"
+    ]
+  },
+  {
+    "title": "Ask yourself dumb questions –…",
+    "url": "https://terrytao.wordpress.com/career-advice/ask-yourself-dumb-questions-and-answer-them/",
+    "authors": [
+      "What's new"
+    ]
+  },
+  {
+    "title": "Learn and relearn your field",
+    "url": "https://terrytao.wordpress.com/career-advice/learn-and-relearn-your-field/",
+    "authors": [
+      "What's new"
+    ]
+  },
+  {
+    "title": "Reflections on a decade of coding",
+    "url": "https://www.scattered-thoughts.net/writing/reflections-on-a-decade-of-coding/",
+    "authors": [
+      "scattered-thoughts.net"
+    ]
+  },
+  {
+    "title": "Going off-script",
+    "url": "https://drewdevault.com/2023/10/13/Going-off-script.html",
+    "authors": [
+      "Drew DeVault's blog"
+    ]
+  },
+  {
+    "title": "Ego death.",
+    "url": "https://krisnova.net/posts/ego-death/",
+    "authors": [
+      "Kris nóva"
+    ]
+  },
+  {
+    "title": "Don't Call Yourself A Programmer, And Other Career Advice",
+    "url": "https://www.kalzumeus.com/2011/10/28/dont-call-yourself-a-programmer/",
+    "authors": [
+      "kalzumeus.com"
+    ]
+  },
+  {
+    "title": "Fantastic Learning Resources",
+    "url": "https://matklad.github.io/2023/08/06/fantastic-learning-resources.html",
+    "authors": [
+      "Alex Kladov"
+    ]
+  },
+  {
+    "title": "My Approach to Building Large Technical Projects",
+    "url": "https://mitchellh.com/writing/building-large-technical-projects",
+    "authors": [
+      "Mitchell Hashimoto"
+    ]
+  },
+  {
+    "title": "Little Languages Are The Future Of Programming",
+    "url": "https://chreke.com/little-languages.html",
+    "authors": [
+      "chreke's blog"
+    ]
+  },
+  {
+    "title": "Hamming, \"You and Your Research\" (June 6, 1995)",
+    "url": "https://www.youtube.com/watch?v=a1zDuOPkMSw",
+    "authors": [
+      "securitylectures"
+    ]
+  },
+  {
+    "title": "The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained",
+    "url": "https://grugbrain.dev/",
+    "authors": [
+      "grugbrain.dev"
+    ]
+  },
+  {
+    "title": "The Ultimate Code Kata",
+    "url": "https://blog.codinghorror.com/the-ultimate-code-kata/",
+    "authors": [
+      "Jeff Atwood"
+    ]
+  },
+  {
+    "title": "Escaping From Gilligan's Island",
+    "url": "https://blog.codinghorror.com/escaping-from-gilligans-island/",
+    "authors": [
+      "Jeff Atwood"
+    ]
+  },
+  {
+    "title": "Metrics For Your Web Application's Dashboards",
+    "url": "https://sirupsen.com/metrics",
+    "authors": [
+      "sirupsen.com"
+    ]
+  },
+  {
+    "title": "Readme Driven Development",
+    "url": "https://tom.preston-werner.com/2010/08/23/readme-driven-development.html",
+    "authors": [
+      "Tom Preston-Werner"
+    ]
+  },
+  {
+    "title": "How SpaceX lands Starship (sort of)",
+    "url": "https://thomas-godden.medium.com/how-spacex-lands-starship-sort-of-ee96cdde650b",
+    "authors": [
+      "Thomas Godden"
+    ]
+  },
+  {
+    "title": "Ask HN: How do I overcome mental laziness?",
+    "url": "https://news.ycombinator.com/item?id=22919697",
+    "authors": [
+      "ycombinator.com"
+    ]
+  },
+  {
+    "title": "Impossible Escape?",
+    "url": "http://datagenetics.com/blog/december12014/index.html",
+    "authors": [
+      "datagenetics.com"
+    ]
+  },
+  {
+    "title": "لینوکس و زندگی",
+    "url": "https://linuxbook.ir/all.html",
+    "authors": [
+      "linuxbook.ir"
+    ]
+  }
+]
