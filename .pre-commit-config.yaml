@@ -1,12 +1,6 @@
 repos:
   - repo: local
     hooks:
-      - id: rumdl
-        name: Fix markdown
-        entry: rumdl check --fix --fail-on error
-        language: system
-        types: [markdown]
-        files: ^content/blog/
       - id: checks
         name: Run checks
         entry: mise run checks
