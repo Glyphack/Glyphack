@@ -4,8 +4,6 @@ category:
   - "Blog"
 tags:
 title: My e-reader setup for reading and taking notes
-share_link: https://share.note.sx/euoe7sr2#3EhZyFMvdsHjF6uvyfk8Nw
-share_updated: 2026-12-30T14:07:36+01:00
 ---
 I have a [Kobo Libra Colour](https://ereader.kobo.com/products/kobo-libra-colour) e-reader, and it is amazing for reading.
 Although it comes with a note-taking app, I almost never use it because getting the notes to my computer is hard.
