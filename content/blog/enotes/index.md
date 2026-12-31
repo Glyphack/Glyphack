@@ -1,9 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-31
 category:
   - "Blog"
 tags:
-  - Active
 title: My e-reader setup for reading and taking notes
 share_link: https://share.note.sx/euoe7sr2#3EhZyFMvdsHjF6uvyfk8Nw
 share_updated: 2026-12-30T14:07:36+01:00
